@@ -1,16 +1,13 @@
-## Hi there 👋
 
-<!--
-**Basiulekk/Basiulekk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Basia
 
-Here are some ideas to get you started:
+I'm 13 years old and learning programming from the ground up. If I were allowed to, I would start working next year, so I'm a bit bummed out that I'm still underage. Since I have to wait, my goal is to build solid skills and become an AI Agent Engineer by 2031.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning:
+- Python 
+- Git & GitHub
+- Java
+- Building  console apps
+Projects:
+
+-Quickly Polish Quiz – a simple text-based quiz game in Python.
